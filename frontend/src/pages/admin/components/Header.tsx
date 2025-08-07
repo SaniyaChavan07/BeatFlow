@@ -9,8 +9,8 @@ const Header = () => {
 					<img src='/Logo1.jpg' className='size-10 text-black' />
 				</Link>
 				<div>
-					<h1 className='text-3xl font-bold'>BeatFlow Manager</h1>
-					<p className='text-sky-400 mt-1'>Manage your BeatFlow catalog</p>
+					<h1 className='text-3xl font-bold'>MelodyStream Manager</h1>
+					<p className='text-sky-400 mt-1'>Manage your MelodyStream catalog</p>
 				</div>
 			</div>
 			<UserButton />

@@ -14,8 +14,8 @@ const Topbar = () => {
     backdrop-blur-md z-10
     ">
         <div className="flex gap-2 items-center">
-            <img src="/Logo1.jpg" className='size-12' alt="BeatFlow" />
-            BeatFlow
+            <img src="/Logo1.jpg" className='size-12' alt="<MelodyStream" />
+            MelodyStream
         </div>
         <div className="flex items-center gap-4"> 
             {isAdmin && (

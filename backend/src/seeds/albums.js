@@ -21,7 +21,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/1.jpg",
 				audioUrl: "/songs/1.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 41, 
+				duration: 3.30, 
 			},
 			{
 				title: "Where We",
@@ -29,7 +29,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/7.jpg",
 				audioUrl: "/songs/7.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 39, 
+				duration: 3.21, 
 			},
 			{
 				title: "Night Changes",
@@ -37,7 +37,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/4.jpg",
 				audioUrl: "/songs/4.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 36, 
+				duration: 3.47, 
 			},
 			{
 				title: "Tum Se Hi",
@@ -45,7 +45,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/11.jpg",
 				audioUrl: "/songs/15.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 36, 
+				duration: 5.21, 
 			},
 			{
 				title: "Blue",
@@ -53,7 +53,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/5.jpg",
 				audioUrl: "/songs/13.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 39, 
+				duration: 3.34, 
 			},
 			{
 				title: "Naina Da Kya Kasoor",
@@ -85,7 +85,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/6.jpg",
 				audioUrl: "/songs/10.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 30, // 0:30
+				duration: 2.29, // 0:30
 			},
 			{
 				title: "Shinunoga E-Wa",
@@ -93,7 +93,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/18.jpg",
 				audioUrl: "/songs/19.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 46, // 0:46
+				duration: 3.06, // 0:46
 			},
 			{
 				title: "Let Me Down Slowly",
@@ -101,7 +101,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/8.jpg",
 				audioUrl: "/songs/14.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 27, 
+				duration: 2.49, 
 			},
 			{
 				title: "Blow Away",
@@ -109,7 +109,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/17.jpg",
 				audioUrl: "/songs/3.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 24, 
+				duration: 3.11, 
 			},
 			{
 				title: "Still With You",
@@ -117,7 +117,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/16.jpg",
 				audioUrl: "/songs/17.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 39, // 0:39
+				duration: 4.00, // 0:39
 			},
 			{
 				title: "Baby",
@@ -125,7 +125,7 @@ const seedDatabase = async () => {
 				imageUrl: "/cover-images/15.jpg",
 				audioUrl: "/songs/12.mp3",
 				plays: Math.floor(Math.random() * 5000),
-				duration: 17, // 0:17
+				duration: 3.34, // 0:17
 			},
 		]);
 
@@ -133,21 +133,21 @@ const seedDatabase = async () => {
 		const albums = [
 			{
 				title: "This is V",
-				artist: "Various Artists",
+				artist: "Kim Taehyung",
 				imageUrl: "/albums/1.jpg",
-				releaseYear: 2024,
+				releaseYear: 2020,
 				songs: createdSongs.slice(0, 4).map((song) => song._id),
 			},
 			{
 				title: "Winter Ahead",
 				artist: "Various Artists",
 				imageUrl: "/albums/2.jpg",
-				releaseYear: 2024,
+				releaseYear: 2022,
 				songs: createdSongs.slice(4, 8).map((song) => song._id),
 			},
 			{
 				title: "One Direction",
-				artist: "Various Artists",
+				artist: "Zayn",
 				imageUrl: "/albums/3.jpg",
 				releaseYear: 2024,
 				songs: createdSongs.slice(8, 11).map((song) => song._id),
@@ -156,7 +156,7 @@ const seedDatabase = async () => {
 				title: "Eastern Dreams",
 				artist: "Various Artists",
 				imageUrl: "/albums/4.jpg",
-				releaseYear: 2024,
+				releaseYear: 2020,
 				songs: createdSongs.slice(11, 14).map((song) => song._id),
 			},
 		];
